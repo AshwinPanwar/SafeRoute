@@ -1,0 +1,47 @@
+# Local environment: docker compose up --build
+# UI at http://localhost:3100, API at http://localhost:8000. Works without any provider key.
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: saferoute
+      POSTGRES_PASSWORD: saferoute # local only; the port is not published
+      POSTGRES_DB: saferoute
+    volumes:
+      - db:/var/lib/postgresql/data
+    healthcheck:
+      # TCP, because the image's first-run setup server listens on the socket only.
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "saferoute"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  backend:
+    build: ./backend
+    env_file:
+      - path: ./backend/.env
+        required: false
+    environment:
+      DATABASE_URL: postgresql://saferoute:saferoute@db:5432/saferoute
+      CORS_ORIGINS: http://localhost:3100
+      ENVIRONMENT: development # the image defaults to production, which needs AUTH_SECRET
+    stop_grace_period: 30s
+    ports:
+      - "127.0.0.1:8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        NEXT_PUBLIC_API_URL: http://localhost:8000
+    ports:
+      - "127.0.0.1:3100:3000"
+    depends_on:
+      backend:
+        condition: service_healthy
+
+volumes:
+  db:

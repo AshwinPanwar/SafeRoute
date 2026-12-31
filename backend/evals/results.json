@@ -1,0 +1,1108 @@
+{
+  "date": "2026-12-31",
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "query_set_version": 1,
+  "corpus": {
+    "documents": 11,
+    "chunks": 125,
+    "median_chunk_tokens": 50
+  },
+  "settings": {
+    "chunk_target_tokens": 500,
+    "chunk_overlap_tokens": 50,
+    "candidates": 20,
+    "rrf_k": 60
+  },
+  "median_latency_ms": {
+    "vector": 11.0,
+    "keyword": 1.0,
+    "hybrid": 11.0
+  },
+  "queries_per_category": {
+    "semantic": 20,
+    "identifier": 20,
+    "mixed": 22
+  },
+  "metrics": {
+    "overall": {
+      "vector": {
+        "recall@1": 0.653,
+        "recall@3": 0.742,
+        "recall@5": 0.823,
+        "mrr@10": 0.733
+      },
+      "keyword": {
+        "recall@1": 0.742,
+        "recall@3": 0.806,
+        "recall@5": 0.806,
+        "mrr@10": 0.78
+      },
+      "hybrid": {
+        "recall@1": 0.702,
+        "recall@3": 0.855,
+        "recall@5": 0.952,
+        "mrr@10": 0.803
+      }
+    },
+    "semantic": {
+      "vector": {
+        "recall@1": 0.7,
+        "recall@3": 0.8,
+        "recall@5": 0.95,
+        "mrr@10": 0.793
+      },
+      "keyword": {
+        "recall@1": 0.35,
+        "recall@3": 0.4,
+        "recall@5": 0.4,
+        "mrr@10": 0.367
+      },
+      "hybrid": {
+        "recall@1": 0.4,
+        "recall@3": 0.6,
+        "recall@5": 0.85,
+        "mrr@10": 0.562
+      }
+    },
+    "identifier": {
+      "vector": {
+        "recall@1": 0.65,
+        "recall@3": 0.65,
+        "recall@5": 0.7,
+        "mrr@10": 0.685
+      },
+      "keyword": {
+        "recall@1": 0.95,
+        "recall@3": 1,
+        "recall@5": 1,
+        "mrr@10": 0.975
+      },
+      "hybrid": {
+        "recall@1": 0.95,
+        "recall@3": 1,
+        "recall@5": 1,
+        "mrr@10": 0.975
+      }
+    },
+    "mixed": {
+      "vector": {
+        "recall@1": 0.614,
+        "recall@3": 0.773,
+        "recall@5": 0.818,
+        "mrr@10": 0.721
+      },
+      "keyword": {
+        "recall@1": 0.909,
+        "recall@3": 1,
+        "recall@5": 1,
+        "mrr@10": 0.977
+      },
+      "hybrid": {
+        "recall@1": 0.75,
+        "recall@3": 0.955,
+        "recall@5": 1,
+        "mrr@10": 0.865
+      }
+    }
+  },
+  "queries": [
+    {
+      "id": "semantic-01",
+      "category": "semantic",
+      "query": "How much time off does a new mom or dad get?",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          null
+        ],
+        "hybrid": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "semantic-02",
+      "category": "semantic",
+      "query": "My grandmother passed away, can I skip work for a few days?",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          null
+        ],
+        "hybrid": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "semantic-03",
+      "category": "semantic",
+      "query": "Can I do my job from Spain for a month?",
+      "ranks": {
+        "vector": [
+          5
+        ],
+        "keyword": [
+          null
+        ],
+        "hybrid": [
+          9
+        ]
+      }
+    },
+    {
+      "id": "semantic-04",
+      "category": "semantic",
+      "query": "Someone stole my notebook computer on the train",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          null
+        ],
+        "hybrid": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "semantic-05",
+      "category": "semantic",
+      "query": "I got a strange mail asking me to buy vouchers for my boss",
+      "ranks": {
+        "vector": [
+          4
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "semantic-06",
+      "category": "semantic",
+      "query": "What should I buy for cooking in freezing temperatures?",
+      "ranks": {
+        "vector": [
+          2
+        ],
+        "keyword": [
+          null
+        ],
+        "hybrid": [
+          5
+        ]
+      }
+    },
+    {
+      "id": "semantic-07",
+      "category": "semantic",
+      "query": "Which shelter survives a mountain blizzard?",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          null
+        ],
+        "hybrid": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "semantic-08",
+      "category": "semantic",
+      "query": "How do I undo a bad deploy?",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "semantic-09",
+      "category": "semantic",
+      "query": "The main datastore has died, what now?",
+      "ranks": {
+        "vector": [
+          4
+        ],
+        "keyword": [
+          null
+        ],
+        "hybrid": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "semantic-10",
+      "category": "semantic",
+      "query": "How fast do I have to react when my pager goes off at night?",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "semantic-11",
+      "category": "semantic",
+      "query": "Can a shopper swap trousers for a bigger size?",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          3
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "semantic-12",
+      "category": "semantic",
+      "query": "Will you mend a torn rucksack at no cost?",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "semantic-13",
+      "category": "semantic",
+      "query": "Who pays customs charges abroad?",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "semantic-14",
+      "category": "semantic",
+      "query": "How long do we hold on to chat transcripts with customers?",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          null
+        ],
+        "hybrid": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "semantic-15",
+      "category": "semantic",
+      "query": "Extra pay for being on standby",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          null
+        ],
+        "hybrid": [
+          5
+        ]
+      }
+    },
+    {
+      "id": "semantic-16",
+      "category": "semantic",
+      "query": "Can I report a bullying teammate without being named?",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "semantic-17",
+      "category": "semantic",
+      "query": "What do I do when the evacuation siren sounds?",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          null
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "semantic-18",
+      "category": "semantic",
+      "query": "Does the purifier make river water safe from viruses?",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "semantic-19",
+      "category": "semantic",
+      "query": "Can I charge drinks at dinner to the firm?",
+      "ranks": {
+        "vector": [
+          2
+        ],
+        "keyword": [
+          null
+        ],
+        "hybrid": [
+          7
+        ]
+      }
+    },
+    {
+      "id": "semantic-20",
+      "category": "semantic",
+      "query": "Which outage made us sell goods below their real cost?",
+      "ranks": {
+        "vector": [
+          6
+        ],
+        "keyword": [
+          null
+        ],
+        "hybrid": [
+          null
+        ]
+      }
+    },
+    {
+      "id": "identifier-01",
+      "category": "identifier",
+      "query": "ERR-4012",
+      "ranks": {
+        "vector": [
+          9
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "identifier-02",
+      "category": "identifier",
+      "query": "err-4021",
+      "ranks": {
+        "vector": [
+          5
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "identifier-03",
+      "category": "identifier",
+      "query": "ERR-4210?",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "identifier-04",
+      "category": "identifier",
+      "query": "HR-240",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "identifier-05",
+      "category": "identifier",
+      "query": "hr-204.",
+      "ranks": {
+        "vector": [
+          7
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "identifier-06",
+      "category": "identifier",
+      "query": "SEC-21",
+      "ranks": {
+        "vector": [
+          9
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "identifier-07",
+      "category": "identifier",
+      "query": "PB-200-XL",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          2
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "identifier-08",
+      "category": "identifier",
+      "query": "v2.3.1",
+      "ranks": {
+        "vector": [
+          null
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "identifier-09",
+      "category": "identifier",
+      "query": "v2.3.10",
+      "ranks": {
+        "vector": [
+          8
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "identifier-10",
+      "category": "identifier",
+      "query": "retry_max_attempts",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "identifier-11",
+      "category": "identifier",
+      "query": "checkout_session_ttl",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "identifier-12",
+      "category": "identifier",
+      "query": "NW-TRK-0045871",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "identifier-13",
+      "category": "identifier",
+      "query": "#A-1029",
+      "ranks": {
+        "vector": [
+          null
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "identifier-14",
+      "category": "identifier",
+      "query": "CVE-2025-31177",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "identifier-15",
+      "category": "identifier",
+      "query": "BT-62",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "identifier-16",
+      "category": "identifier",
+      "query": "svc-orders-02",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "identifier-17",
+      "category": "identifier",
+      "query": "RP-17",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "identifier-18",
+      "category": "identifier",
+      "query": "TN-311",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "identifier-19",
+      "category": "identifier",
+      "query": "fin-114",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "identifier-20",
+      "category": "identifier",
+      "query": "WH-21",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "mixed-01",
+      "category": "mixed",
+      "query": "What should I do when ERR-4012 appears on many orders?",
+      "ranks": {
+        "vector": [
+          3
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "mixed-02",
+      "category": "mixed",
+      "query": "Who approves a long holiday under HR-240?",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "mixed-03",
+      "category": "mixed",
+      "query": "Does HR-262 pay hiring managers?",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "mixed-04",
+      "category": "mixed",
+      "query": "How heavy is the TN-310 tent?",
+      "ranks": {
+        "vector": [
+          2
+        ],
+        "keyword": [
+          2
+        ],
+        "hybrid": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "mixed-05",
+      "category": "mixed",
+      "query": "Maximum load for PB-210",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "mixed-06",
+      "category": "mixed",
+      "query": "Can the LN-240 lantern use the CH-5 charger?",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "mixed-07",
+      "category": "mixed",
+      "query": "What changed in v2.3.2 about tax?",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "mixed-08",
+      "category": "mixed",
+      "query": "Does v2.3.0 have a double charge bug?",
+      "ranks": {
+        "vector": [
+          4
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "mixed-09",
+      "category": "mixed",
+      "query": "What does ERR-4120 mean for reserved stock?",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "mixed-10",
+      "category": "mixed",
+      "query": "How long does production access under SEC-31 last?",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "mixed-11",
+      "category": "mixed",
+      "query": "Why is payment_timeout_ms so high?",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "mixed-12",
+      "category": "mixed",
+      "query": "Which label_format do thermal printers need?",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "mixed-13",
+      "category": "mixed",
+      "query": "What is form RP-7 for?",
+      "ranks": {
+        "vector": [
+          null
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "mixed-14",
+      "category": "mixed",
+      "query": "How soon must we patch serious bugs under SEC-51?",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "mixed-15",
+      "category": "mixed",
+      "query": "INC-118 root cause",
+      "ranks": {
+        "vector": [
+          9
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "mixed-16",
+      "category": "mixed",
+      "query": "Is it safe to send another refund for ERR-4212?",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "mixed-17",
+      "category": "mixed",
+      "query": "FIN-140 deadline for handing in receipts",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "mixed-18",
+      "category": "mixed",
+      "query": "Do I owe money back under HR-255 if I quit?",
+      "ranks": {
+        "vector": [
+          2
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "mixed-19",
+      "category": "mixed",
+      "query": "Can db_pool_max go up if we add more servers?",
+      "ranks": {
+        "vector": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "mixed-20",
+      "category": "mixed",
+      "query": "Does the ST-075 work in the cold?",
+      "ranks": {
+        "vector": [
+          null
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          5
+        ]
+      }
+    },
+    {
+      "id": "mixed-21",
+      "category": "mixed",
+      "query": "What must be set before moving to v2.4.0?",
+      "ranks": {
+        "vector": [
+          7,
+          6
+        ],
+        "keyword": [
+          1,
+          2
+        ],
+        "hybrid": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "mixed-22",
+      "category": "mixed",
+      "query": "Which release fixed the double charges from INC-181?",
+      "ranks": {
+        "vector": [
+          3,
+          1
+        ],
+        "keyword": [
+          3,
+          1
+        ],
+        "hybrid": [
+          3,
+          1
+        ]
+      }
+    }
+  ]
+}

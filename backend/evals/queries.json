@@ -1,0 +1,696 @@
+{
+  "version": 1,
+  "description": "Labels name a document and an exact quote, so they survive a change of chunk size. Written before the first run and not adjusted to the results.",
+  "queries": [
+    {
+      "id": "semantic-01",
+      "category": "semantic",
+      "query": "How much time off does a new mom or dad get?",
+      "relevant": [
+        {
+          "document": "hr-policy.md",
+          "quote": "18 weeks away from work on full pay"
+        }
+      ]
+    },
+    {
+      "id": "semantic-02",
+      "category": "semantic",
+      "query": "My grandmother passed away, can I skip work for a few days?",
+      "relevant": [
+        {
+          "document": "hr-policy.md",
+          "quote": "an employee can take up to ten paid days"
+        }
+      ]
+    },
+    {
+      "id": "semantic-03",
+      "category": "semantic",
+      "query": "Can I do my job from Spain for a month?",
+      "relevant": [
+        {
+          "document": "hr-policy.md",
+          "quote": "Working from another country is limited to 20 days"
+        }
+      ]
+    },
+    {
+      "id": "semantic-04",
+      "category": "semantic",
+      "query": "Someone stole my notebook computer on the train",
+      "relevant": [
+        {
+          "document": "security-policy.md",
+          "quote": "Call the security hotline on extension 7911"
+        }
+      ]
+    },
+    {
+      "id": "semantic-05",
+      "category": "semantic",
+      "query": "I got a strange mail asking me to buy vouchers for my boss",
+      "relevant": [
+        {
+          "document": "security-policy.md",
+          "quote": "Real colleagues never ask for gift cards"
+        }
+      ]
+    },
+    {
+      "id": "semantic-06",
+      "category": "semantic",
+      "query": "What should I buy for cooking in freezing temperatures?",
+      "relevant": [
+        {
+          "document": "product-specs.md",
+          "quote": "Keeps full output at minus 25 degrees"
+        }
+      ]
+    },
+    {
+      "id": "semantic-07",
+      "category": "semantic",
+      "query": "Which shelter survives a mountain blizzard?",
+      "relevant": [
+        {
+          "document": "product-specs.md",
+          "quote": "A four-season dome for snow and exposed ridges"
+        }
+      ]
+    },
+    {
+      "id": "semantic-08",
+      "category": "semantic",
+      "query": "How do I undo a bad deploy?",
+      "relevant": [
+        {
+          "document": "on-call-guide.md",
+          "quote": "Undo the most recent deployment first"
+        }
+      ]
+    },
+    {
+      "id": "semantic-09",
+      "category": "semantic",
+      "query": "The main datastore has died, what now?",
+      "relevant": [
+        {
+          "document": "on-call-guide.md",
+          "quote": "dbctl promote replica-2"
+        }
+      ]
+    },
+    {
+      "id": "semantic-10",
+      "category": "semantic",
+      "query": "How fast do I have to react when my pager goes off at night?",
+      "relevant": [
+        {
+          "document": "on-call-guide.md",
+          "quote": "Acknowledge a SEV1 page within 5 minutes"
+        }
+      ]
+    },
+    {
+      "id": "semantic-11",
+      "category": "semantic",
+      "query": "Can a shopper swap trousers for a bigger size?",
+      "relevant": [
+        {
+          "document": "shipping-and-returns.md",
+          "quote": "There is no direct exchange"
+        }
+      ]
+    },
+    {
+      "id": "semantic-12",
+      "category": "semantic",
+      "query": "Will you mend a torn rucksack at no cost?",
+      "relevant": [
+        {
+          "document": "shipping-and-returns.md",
+          "quote": "mended for free for as long as the customer owns"
+        }
+      ]
+    },
+    {
+      "id": "semantic-13",
+      "category": "semantic",
+      "query": "Who pays customs charges abroad?",
+      "relevant": [
+        {
+          "document": "shipping-and-returns.md",
+          "quote": "the recipient pays duties and import tax"
+        }
+      ]
+    },
+    {
+      "id": "semantic-14",
+      "category": "semantic",
+      "query": "How long do we hold on to chat transcripts with customers?",
+      "relevant": [
+        {
+          "document": "security-policy.md",
+          "quote": "Support conversations are erased after 24 months"
+        }
+      ]
+    },
+    {
+      "id": "semantic-15",
+      "category": "semantic",
+      "query": "Extra pay for being on standby",
+      "relevant": [
+        {
+          "document": "on-call-guide.md",
+          "quote": "Carrying the pager earns 350 euros per week"
+        }
+      ]
+    },
+    {
+      "id": "semantic-16",
+      "category": "semantic",
+      "query": "Can I report a bullying teammate without being named?",
+      "relevant": [
+        {
+          "document": "hr-policy.md",
+          "quote": "through the ethics line"
+        }
+      ]
+    },
+    {
+      "id": "semantic-17",
+      "category": "semantic",
+      "query": "What do I do when the evacuation siren sounds?",
+      "relevant": [
+        {
+          "document": "warehouse-handbook.md",
+          "quote": "gather at the car park"
+        }
+      ]
+    },
+    {
+      "id": "semantic-18",
+      "category": "semantic",
+      "query": "Does the purifier make river water safe from viruses?",
+      "relevant": [
+        {
+          "document": "product-specs.md",
+          "quote": "removes bacteria and protozoa but not viruses"
+        }
+      ]
+    },
+    {
+      "id": "semantic-19",
+      "category": "semantic",
+      "query": "Can I charge drinks at dinner to the firm?",
+      "relevant": [
+        {
+          "document": "travel-and-expenses.md",
+          "quote": "Alcohol is never reimbursed"
+        }
+      ]
+    },
+    {
+      "id": "semantic-20",
+      "category": "semantic",
+      "query": "Which outage made us sell goods below their real cost?",
+      "relevant": [
+        {
+          "document": "incident-reviews.md",
+          "quote": "The company honoured the lower price"
+        }
+      ]
+    },
+    {
+      "id": "identifier-01",
+      "category": "identifier",
+      "query": "ERR-4012",
+      "relevant": [
+        {
+          "document": "error-code-runbook.md",
+          "quote": "The carrier refused to create a shipping label"
+        }
+      ]
+    },
+    {
+      "id": "identifier-02",
+      "category": "identifier",
+      "query": "err-4021",
+      "relevant": [
+        {
+          "document": "error-code-runbook.md",
+          "quote": "No driver collected the parcels"
+        }
+      ]
+    },
+    {
+      "id": "identifier-03",
+      "category": "identifier",
+      "query": "ERR-4210?",
+      "relevant": [
+        {
+          "document": "error-code-runbook.md",
+          "quote": "The customer was charged two times for one order"
+        }
+      ]
+    },
+    {
+      "id": "identifier-04",
+      "category": "identifier",
+      "query": "HR-240",
+      "relevant": [
+        {
+          "document": "hr-policy.md",
+          "quote": "Everyone accrues 26 days"
+        }
+      ]
+    },
+    {
+      "id": "identifier-05",
+      "category": "identifier",
+      "query": "hr-204.",
+      "relevant": [
+        {
+          "document": "hr-policy.md",
+          "quote": "18 weeks away from work on full pay"
+        }
+      ]
+    },
+    {
+      "id": "identifier-06",
+      "category": "identifier",
+      "query": "SEC-21",
+      "relevant": [
+        {
+          "document": "security-policy.md",
+          "quote": "Call the security hotline on extension 7911"
+        }
+      ]
+    },
+    {
+      "id": "identifier-07",
+      "category": "identifier",
+      "query": "PB-200-XL",
+      "relevant": [
+        {
+          "document": "product-specs.md",
+          "quote": "torso lengths from 50 to 58 cm"
+        }
+      ]
+    },
+    {
+      "id": "identifier-08",
+      "category": "identifier",
+      "query": "v2.3.1",
+      "relevant": [
+        {
+          "document": "release-notes.md",
+          "quote": "Fixes duplicate charges when a shopper"
+        }
+      ]
+    },
+    {
+      "id": "identifier-09",
+      "category": "identifier",
+      "query": "v2.3.10",
+      "relevant": [
+        {
+          "document": "release-notes.md",
+          "quote": "Fixes a memory leak in the stock sync worker"
+        }
+      ]
+    },
+    {
+      "id": "identifier-10",
+      "category": "identifier",
+      "query": "retry_max_attempts",
+      "relevant": [
+        {
+          "document": "platform-configuration.md",
+          "quote": "`retry_max_attempts` defaults to 4"
+        }
+      ]
+    },
+    {
+      "id": "identifier-11",
+      "category": "identifier",
+      "query": "checkout_session_ttl",
+      "relevant": [
+        {
+          "document": "platform-configuration.md",
+          "quote": "Seconds before an idle session ends"
+        }
+      ]
+    },
+    {
+      "id": "identifier-12",
+      "category": "identifier",
+      "query": "NW-TRK-0045871",
+      "relevant": [
+        {
+          "document": "shipping-and-returns.md",
+          "quote": "Tracking numbers look like NW-TRK-0045871"
+        }
+      ]
+    },
+    {
+      "id": "identifier-13",
+      "category": "identifier",
+      "query": "#A-1029",
+      "relevant": [
+        {
+          "document": "shipping-and-returns.md",
+          "quote": "Order #A-1029 is a useful example"
+        }
+      ]
+    },
+    {
+      "id": "identifier-14",
+      "category": "identifier",
+      "query": "CVE-2025-31177",
+      "relevant": [
+        {
+          "document": "security-policy.md",
+          "quote": "CVE-2025-31177 in the image library"
+        }
+      ]
+    },
+    {
+      "id": "identifier-15",
+      "category": "identifier",
+      "query": "BT-62",
+      "relevant": [
+        {
+          "document": "product-specs.md",
+          "quote": "BT-26 and BT-62 look alike"
+        }
+      ]
+    },
+    {
+      "id": "identifier-16",
+      "category": "identifier",
+      "query": "svc-orders-02",
+      "relevant": [
+        {
+          "document": "on-call-guide.md",
+          "quote": "`svc-orders-02` handles refunds"
+        }
+      ]
+    },
+    {
+      "id": "identifier-17",
+      "category": "identifier",
+      "query": "RP-17",
+      "relevant": [
+        {
+          "document": "shipping-and-returns.md",
+          "quote": "Form RP-17 records a warranty claim"
+        }
+      ]
+    },
+    {
+      "id": "identifier-18",
+      "category": "identifier",
+      "query": "TN-311",
+      "relevant": [
+        {
+          "document": "product-specs.md",
+          "quote": "The three-person model"
+        }
+      ]
+    },
+    {
+      "id": "identifier-19",
+      "category": "identifier",
+      "query": "fin-114",
+      "relevant": [
+        {
+          "document": "travel-and-expenses.md",
+          "quote": "The daily allowance is 32 euros"
+        }
+      ]
+    },
+    {
+      "id": "identifier-20",
+      "category": "identifier",
+      "query": "WH-21",
+      "relevant": [
+        {
+          "document": "warehouse-handbook.md",
+          "quote": "Form WH-21 is used for near misses"
+        }
+      ]
+    },
+    {
+      "id": "mixed-01",
+      "category": "mixed",
+      "query": "What should I do when ERR-4012 appears on many orders?",
+      "relevant": [
+        {
+          "document": "error-code-runbook.md",
+          "quote": "switch to the backup carrier"
+        }
+      ]
+    },
+    {
+      "id": "mixed-02",
+      "category": "mixed",
+      "query": "Who approves a long holiday under HR-240?",
+      "relevant": [
+        {
+          "document": "hr-policy.md",
+          "quote": "need approval from a department head"
+        }
+      ]
+    },
+    {
+      "id": "mixed-03",
+      "category": "mixed",
+      "query": "Does HR-262 pay hiring managers?",
+      "relevant": [
+        {
+          "document": "hr-policy.md",
+          "quote": "Hiring managers and the People team are not eligible"
+        }
+      ]
+    },
+    {
+      "id": "mixed-04",
+      "category": "mixed",
+      "query": "How heavy is the TN-310 tent?",
+      "relevant": [
+        {
+          "document": "product-specs.md",
+          "quote": "Packed weight 1.9 kg"
+        }
+      ]
+    },
+    {
+      "id": "mixed-05",
+      "category": "mixed",
+      "query": "Maximum load for PB-210",
+      "relevant": [
+        {
+          "document": "product-specs.md",
+          "quote": "Maximum comfortable load 20 kg"
+        }
+      ]
+    },
+    {
+      "id": "mixed-06",
+      "category": "mixed",
+      "query": "Can the LN-240 lantern use the CH-5 charger?",
+      "relevant": [
+        {
+          "document": "product-specs.md",
+          "quote": "| LN-240 | BT-62 | CH-9 |"
+        }
+      ]
+    },
+    {
+      "id": "mixed-07",
+      "category": "mixed",
+      "query": "What changed in v2.3.2 about tax?",
+      "relevant": [
+        {
+          "document": "release-notes.md",
+          "quote": "Corrects rounding of tax"
+        }
+      ]
+    },
+    {
+      "id": "mixed-08",
+      "category": "mixed",
+      "query": "Does v2.3.0 have a double charge bug?",
+      "relevant": [
+        {
+          "document": "release-notes.md",
+          "quote": "known fault that can charge a card twice"
+        }
+      ]
+    },
+    {
+      "id": "mixed-09",
+      "category": "mixed",
+      "query": "What does ERR-4120 mean for reserved stock?",
+      "relevant": [
+        {
+          "document": "error-code-runbook.md",
+          "quote": "Stock reserved for the cart has been released"
+        }
+      ]
+    },
+    {
+      "id": "mixed-10",
+      "category": "mixed",
+      "query": "How long does production access under SEC-31 last?",
+      "relevant": [
+        {
+          "document": "security-policy.md",
+          "quote": "It lasts four hours"
+        }
+      ]
+    },
+    {
+      "id": "mixed-11",
+      "category": "mixed",
+      "query": "Why is payment_timeout_ms so high?",
+      "relevant": [
+        {
+          "document": "platform-configuration.md",
+          "quote": "8000 because banks can be slow"
+        }
+      ]
+    },
+    {
+      "id": "mixed-12",
+      "category": "mixed",
+      "query": "Which label_format do thermal printers need?",
+      "relevant": [
+        {
+          "document": "platform-configuration.md",
+          "quote": "Thermal printers in the warehouse need `zpl`"
+        }
+      ]
+    },
+    {
+      "id": "mixed-13",
+      "category": "mixed",
+      "query": "What is form RP-7 for?",
+      "relevant": [
+        {
+          "document": "shipping-and-returns.md",
+          "quote": "Attach form RP-7 to every parcel"
+        }
+      ]
+    },
+    {
+      "id": "mixed-14",
+      "category": "mixed",
+      "query": "How soon must we patch serious bugs under SEC-51?",
+      "relevant": [
+        {
+          "document": "security-policy.md",
+          "quote": "patched within 48 hours"
+        }
+      ]
+    },
+    {
+      "id": "mixed-15",
+      "category": "mixed",
+      "query": "INC-118 root cause",
+      "relevant": [
+        {
+          "document": "incident-reviews.md",
+          "quote": "An expired certificate on the payment proxy"
+        }
+      ]
+    },
+    {
+      "id": "mixed-16",
+      "category": "mixed",
+      "query": "Is it safe to send another refund for ERR-4212?",
+      "relevant": [
+        {
+          "document": "error-code-runbook.md",
+          "quote": "would pay the customer twice"
+        }
+      ]
+    },
+    {
+      "id": "mixed-17",
+      "category": "mixed",
+      "query": "FIN-140 deadline for handing in receipts",
+      "relevant": [
+        {
+          "document": "travel-and-expenses.md",
+          "quote": "Submit receipts in the expense tool within 30 days"
+        }
+      ]
+    },
+    {
+      "id": "mixed-18",
+      "category": "mixed",
+      "query": "Do I owe money back under HR-255 if I quit?",
+      "relevant": [
+        {
+          "document": "hr-policy.md",
+          "quote": "half of the fee is deducted"
+        }
+      ]
+    },
+    {
+      "id": "mixed-19",
+      "category": "mixed",
+      "query": "Can db_pool_max go up if we add more servers?",
+      "relevant": [
+        {
+          "document": "platform-configuration.md",
+          "quote": "the product of instances and `db_pool_max`"
+        }
+      ]
+    },
+    {
+      "id": "mixed-20",
+      "category": "mixed",
+      "query": "Does the ST-075 work in the cold?",
+      "relevant": [
+        {
+          "document": "product-specs.md",
+          "quote": "Output falls sharply below minus 5"
+        }
+      ]
+    },
+    {
+      "id": "mixed-21",
+      "category": "mixed",
+      "query": "What must be set before moving to v2.4.0?",
+      "relevant": [
+        {
+          "document": "release-notes.md",
+          "quote": "must be present before you upgrade"
+        },
+        {
+          "document": "platform-configuration.md",
+          "quote": "There is no default since v2.4.0"
+        }
+      ]
+    },
+    {
+      "id": "mixed-22",
+      "category": "mixed",
+      "query": "Which release fixed the double charges from INC-181?",
+      "relevant": [
+        {
+          "document": "release-notes.md",
+          "quote": "Fixes duplicate charges when a shopper"
+        },
+        {
+          "document": "incident-reviews.md",
+          "quote": "Around 310 cards were charged twice"
+        }
+      ]
+    }
+  ]
+}

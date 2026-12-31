@@ -26,3 +26,10 @@ yarn-error.log*
 .idea/
 .DS_Store
 Thumbs.db
+
+# Local database and caches
+.pgdata/
+.cache/
+.fastembed_cache/
+*.tsbuildinfo
+next-env.d.ts

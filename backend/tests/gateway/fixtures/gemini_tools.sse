@@ -1,0 +1,5 @@
+: Doc-derived fixture, not recorded from the live API. The signature is on the first parallel call only.
+data: {"candidates":[{"content":{"parts":[{"functionCall":{"id":"fc_a","name":"search_documents","args":{"query":"ERR-4012"}},"thoughtSignature":"c2lnLUE="},{"functionCall":{"id":"fc_b","name":"get_time","args":{}}}],"role":"model"},"index":0}]}
+
+data: {"candidates":[{"content":{"parts":[{"text":""}],"role":"model"},"finishReason":"STOP","index":0}],"usageMetadata":{"promptTokenCount":60,"candidatesTokenCount":18,"totalTokenCount":90,"thoughtsTokenCount":12}}
+

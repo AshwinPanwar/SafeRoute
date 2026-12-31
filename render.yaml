@@ -1,0 +1,36 @@
+# Render Blueprint for the API. The database is external (Neon or Supabase) and the frontend is on
+# Vercel. Values marked `sync: false` are entered in the Render dashboard.
+services:
+  - type: web
+    name: saferoute-api
+    runtime: docker
+    plan: free # sleeps when idle; use a paid plan before measuring latency
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /healthz
+    numInstances: 1 # gateway state is in memory
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: AUTH_SECRET
+        generateValue: true
+      - key: DATABASE_URL
+        sync: false
+      - key: DATABASE_STATEMENT_CACHE_SIZE
+        value: "0" # safe with pooled connection strings
+      - key: CORS_ORIGINS
+        sync: false
+      # Check this after the first deploy. If it is too low, visitors share one rate limit; if it
+      # is too high, clients can fake their address.
+      - key: TRUSTED_PROXY_HOPS
+        value: "1"
+      - key: DAILY_SPEND_CAP_USD
+        value: "2.0"
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: OPENROUTER_API_KEY
+        sync: false

@@ -1,0 +1,12 @@
+{
+  "include": ["backend"],
+  "exclude": ["**/node_modules", "**/__pycache__", "**/.venv"],
+  "venvPath": "backend",
+  "venv": ".venv",
+  "pythonVersion": "3.12",
+  "typeCheckingMode": "off",
+  "executionEnvironments": [
+    { "root": "backend/tests", "extraPaths": ["backend", "backend/tests/gateway", "backend/tests/rag", "backend/tests/agent", "backend/tests/api"] },
+    { "root": "backend" }
+  ]
+}
